@@ -8,21 +8,21 @@ class AgentAdjutant < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/syarihu/agent-adjutant/releases/download/v0.8.0/agent-adjutant-aarch64-apple-darwin.tar.gz"
-      sha256 "832609e2026b6b7f588156668383ddc59e74480443b98405116b1531c8c48239"
+      url "https://github.com/syarihu/agent-adjutant/releases/download/v0.9.0/agent-adjutant-aarch64-apple-darwin.tar.gz"
+      sha256 "6dc879ab96c5dc236befa45e6646500c0b9272a3d5b965b2077d169e247e32b4"
     else
-      url "https://github.com/syarihu/agent-adjutant/releases/download/v0.8.0/agent-adjutant-x86_64-apple-darwin.tar.gz"
-      sha256 "9bc827bdd4dbc97e98241beb1791ac0900df1088a3d509845757ae2459910f6e"
+      url "https://github.com/syarihu/agent-adjutant/releases/download/v0.9.0/agent-adjutant-x86_64-apple-darwin.tar.gz"
+      sha256 "c84bc91409039f8d8039cc389469ebd08ae464b8c45556108e1ded117a7314a0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/syarihu/agent-adjutant/releases/download/v0.8.0/agent-adjutant-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e0da4dba297409b8ec40ce95d9427179de126ced0767975ab9d4a10eeda949a5"
+      url "https://github.com/syarihu/agent-adjutant/releases/download/v0.9.0/agent-adjutant-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "39e52554734dbed033ff42742f269faf94bd6d5dc1000d8e89318fe1e0525e34"
     else
-      url "https://github.com/syarihu/agent-adjutant/releases/download/v0.8.0/agent-adjutant-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8d3f4ef78ce88a5eb3c08461373faea1dc708bf4ba8ea819bcf1ceeda13b7f62"
+      url "https://github.com/syarihu/agent-adjutant/releases/download/v0.9.0/agent-adjutant-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "35343fa1d850e896cd3b3a555d6a0145b80a49c52b6308bb899a080e3d22912e"
     end
   end
 
@@ -60,8 +60,8 @@ class AgentAdjutant < Formula
   end
 
   test do
-    assert_match "adjutant 0.8.0", shell_output("#{bin}/adjutant --version")
-    assert_match "adjutant 0.8.0", shell_output("#{bin}/adj --version")
+    assert_match "adjutant 0.9.0", shell_output("#{bin}/adjutant --version")
+    assert_match "adjutant 0.9.0", shell_output("#{bin}/adj --version")
     if OS.mac?
       system "codesign", "--verify", "--deep", "--strict", "#{prefix}/Adjutant.app"
     end
