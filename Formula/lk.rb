@@ -1,26 +1,26 @@
 class Lk < Formula
   desc "Local knowledge base CLI for Claude Code"
   homepage "https://github.com/syarihu/local-knowledge-cli"
-  version "0.21.0"
+  version "0.22.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/syarihu/local-knowledge-cli/releases/download/v#{version}/lk-aarch64-apple-darwin.tar.gz"
-      sha256 "53d592c74aa32795575892d38fb29b93c5791bf11bb1b83c12a09b844d2c3190"
+      sha256 "be5d188ca3f552ad9262c79e89a0bce9371c3a8549fcc47ec626b334bd13ae51"
     else
       url "https://github.com/syarihu/local-knowledge-cli/releases/download/v#{version}/lk-x86_64-apple-darwin.tar.gz"
-      sha256 "5cadacdbd72db3c294ffebae83d861a1b58f0a99d7fbaf953725919bb6a82cb5"
+      sha256 "ae79c84f33c824af529258eb29de3b06628745bcc348673352772a64332d0f47"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/syarihu/local-knowledge-cli/releases/download/v#{version}/lk-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c57ff328c25c4fa335017a1cb0e0b4f7bd7254e4e2bd220d809b524d0687b240"
+      sha256 "3dfdf175f52da78db668b8829639139f5300ebd3a12add001f90ad77e51a968c"
     else
       url "https://github.com/syarihu/local-knowledge-cli/releases/download/v#{version}/lk-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "60ee0561cfe6831bb3a0f88a01187ad9b7d727d692226a26227a61d773d229c4"
+      sha256 "71941825d27560e33fbeda2ad7ee567f3f2977f8b5be80c1e1dff1169f306939"
     end
   end
 
